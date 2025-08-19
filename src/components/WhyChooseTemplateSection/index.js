@@ -1,0 +1,1 @@
+export { WhyChooseTemplateSection } from "./WhyChooseTemplateSection";
